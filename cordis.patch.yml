@@ -1,0 +1,13 @@
+# dsh-browser-lite — 浏览器工具（源自 dsh-tool-browser 0.1.0，放宽 peer 版本）
+- insert:
+    - id: browser-lite
+      name: dsh-browser-lite
+      config:
+        headless: true
+        # 实测：chromium headless-shell 开一个页面约 420MB，firefox 约 750MB，所以默认还是 chromium
+        engine: chromium
+        idleCloseMs: 300000
+        outputDir: ~/fatfish/browser/screenshots
+        # 从 ~/fatfish/browser_test/chatgptprof 的 Firefox 里导出的 cookie（含 cf_clearance + 登录态）
+        cookieFile: ~/fatfish/browser/cookies.json
+        userAgent: Mozilla/5.0 (X11; Linux x86_64; rv:157.0) Gecko/20100101 Firefox/157.0
